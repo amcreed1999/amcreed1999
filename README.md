@@ -2,7 +2,7 @@
 
 Technical Lead and AI engineer in Melbourne. I ship LLM and agentic systems to production at Freight Cyber, and I'm the main technical point of contact for the transport operators who use them, from first conversation through rollout.
 
-I came to software from electrical engineering and taught myself. Lately that means MCP, LLM gateways, agentic workflows and evals.
+I came to software from electrical engineering. Lately that means MCP, LLM gateways, agentic workflows and evals.
 
 ## What I'm building
 
